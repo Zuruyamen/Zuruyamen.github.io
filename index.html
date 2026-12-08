@@ -3,14 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>YouTube Bot</title>
-<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6}</style>
+<title>Daily Video Uploader</title>
+<style>body{font-family:system-ui,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.6}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid #ccc;font-size:14px}</style>
 </head>
 <body>
-<h1>YouTube Bot</h1>
-<p>YouTube Bot is a private tool used by a single channel owner to create original educational videos
-and upload them to their own YouTube channel through the YouTube Data API.</p>
-<p>It is not offered to other users.</p>
-<p><a href="privacy.html">Privacy Policy</a></p>
+<h1>Daily Video Uploader</h1>
+<p>Daily Video Uploader is a private desktop tool used by a single channel owner. It creates original
+educational videos and uploads them to the owner's own YouTube channel through the YouTube Data API.</p>
+<p>It is not offered or distributed to other users.</p>
+
+<h2>How it works</h2>
+<ol>
+<li>The owner authorizes the tool once with Google sign-in (OAuth 2.0, <code>youtube.upload</code> scope only).</li>
+<li>Once a day, the tool creates a new video on the owner's computer.</li>
+<li>It uploads the video with its title, description and tags to the owner's channel.</li>
+</ol>
+
+<footer>
+<p>This app uses YouTube API Services. See the
+<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>.</p>
+<p><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a></p>
+</footer>
 </body>
 </html>
